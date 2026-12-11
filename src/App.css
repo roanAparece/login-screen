@@ -1,0 +1,216 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: #4338c8;
+}
+
+body {
+  display: block;
+  margin: 0;
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  color: #111827;
+}
+
+/* Inalis ang default style ng Vite (guhit sa gilid, naka-center na text) */
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+  display: block;
+  text-align: left;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  background: #4338c8;
+}
+
+.login {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Header: walang hiwalay na kulay, asul ang buong background */
+.login-header {
+  position: relative;
+  height: 330px;
+  padding: 80px max(32px, calc(50% - 163px)) 0;
+  color: #fff;
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.circle-big {
+  width: 240px;
+  height: 240px;
+  top: -70px;
+  left: calc(50% + 35px);
+}
+
+.circle-small {
+  width: 90px;
+  height: 90px;
+  top: 150px;
+  left: calc(50% + 65px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: #fff;
+  color: #4338c8;
+}
+
+.logo svg {
+  width: 28px;
+  height: 28px;
+}
+
+h1 {
+  position: relative;
+  margin: 24px 0 8px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.subtitle {
+  position: relative;
+  margin: 0;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Card: nasa gitna, 350px ang max na lapad */
+.login-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: calc(100% - 40px);
+  max-width: 350px;
+  margin: -56px auto 40px;
+  padding: 24px;
+  background: #fff;
+  border-radius: 32px;
+  box-shadow: 0 12px 32px rgba(15, 10, 80, 0.35);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field-label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 52px;
+  padding: 0 16px;
+  background: #f8f9fc;
+  border: 1px solid #9ca3af;
+  border-radius: 16px;
+  color: #4b5563;
+}
+
+.input-wrap:focus-within {
+  border-color: #4338c8;
+  box-shadow: 0 0 0 3px rgba(67, 56, 200, 0.2);
+}
+
+.input-wrap svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+}
+
+.input-wrap input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #111827;
+}
+
+.input-wrap input::placeholder {
+  color: #6b7280;
+}
+
+.sign-in {
+  height: 56px;
+  border: none;
+  border-radius: 16px;
+  background: #4338c8;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(67, 56, 200, 0.35);
+}
+
+.sign-in:hover {
+  background: #3730a3;
+}
+
+.sign-in:focus-visible,
+.forgot-link:focus-visible {
+  outline: 3px solid rgba(67, 56, 200, 0.4);
+  outline-offset: 2px;
+}
+
+.forgot-link {
+  align-self: center;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #4338c8;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fee2e2;
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+.welcome-text {
+  margin: 0;
+  text-align: center;
+  font-size: 16px;
+}
